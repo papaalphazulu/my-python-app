@@ -1,0 +1,5 @@
+{
+  "baseInstall": "cd /tmp\nsudo apt-get update\nsudo DEBIAN_FRONTEND=noninteractive apt-get install -y python3.12-venv=3.12.3-1ubuntu0.18",
+  "install": "[ ! -d '/agent/repos/my-python-app' ] || cd '/agent/repos/my-python-app' || exit $?\npython3 -m venv .venv\n.venv/bin/pip install -r python/requirements.txt\ncd approuter\nnpm ci",
+  "start": ""
+}
